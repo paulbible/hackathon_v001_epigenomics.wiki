@@ -2,4 +2,4 @@ Welcome to the hackathon_v001_epigenomics wiki!
 
 ***
 
-This is a text project.
+This is a test project.
